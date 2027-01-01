@@ -1,8 +1,8 @@
-<p align="center"><img src="cards/header.svg" width="100%" alt="VATSAL, with each letter drawn in the style of a different project: a text message, a redacted file, a board game, a gold mine, an emergency stop and a diving judge's scorecard. Vatsal Pareshkumar. I build software, then design how it feels to use."></p>
+<p align="center"><img src="cards/header.svg" width="100%" alt="VATSAL, with each letter drawn in the style of a different project: a text message, a redacted file, a board game, a gold mine, a number plate and a red flag. Vatsal Pareshkumar. I build software, then design how it feels to use."></p>
 
 I study Artificial Intelligence at De Montfort University and run **Vats Labs**. I'm also President of the **DMU Quant Society**.
 
-I work on two things at once: the code, and how it feels to use. **Every project below has its own look, taken from what it does.** A scam checker looks like a text message. A trading system looks like a machine with a stop button.
+I work on two things at once: the code, and how it feels to use. **Every project below has its own look, taken from what it does.** A scam checker looks like a text message. A car checker looks like a number plate.
 
 [Email](mailto:userVatsal@outlook.com) · [LinkedIn](https://linkedin.com/in/uservatsal) · [OutputLens](https://outputlens.com)
 
@@ -15,22 +15,15 @@ I work on two things at once: the code, and how it feels to use. **Every project
 <a href="https://quanttrap.vercel.app"><img src="cards/quanttrap.svg" width="49%" alt="QuantTrap: 30 finance questions that catch AI models, drawn as a board game. Play it live."></a>
 </p>
 <p>
+<a href="https://ledgerflag.vercel.app"><img src="cards/ledgerflag.svg" width="49%" alt="LedgerFlag: type a company's name and a red answer says it can't pay its debts and is closing down. Try it live."></a>
+<a href="https://uk-car-finder.vercel.app"><img src="cards/car-finder.svg" width="49%" alt="Car Finder: checks a used car's MOT, mileage, history and finance before you buy, drawn with number plates. Try it live."></a>
+</p>
+<p>
 <a href="https://goldrush-bot.vercel.app"><img src="cards/goldrush.svg" width="49%" alt="Goldrush: a pixel gold mine showing a game bot going from 14 wins out of 18 to all 18."></a>
 <img src="cards/scamshield.svg" width="49%" alt="ScamShield: a phone marks a fake bank text as a scam. Private repo.">
 </p>
 
-## Built, and kept private
-
-<p>
-<img src="cards/vatsalfund.svg" width="49%" alt="vatsalfund: a share-trading system that stops after losing 3% in a day, drawn as a machine with an emergency stop.">
-<img src="cards/earnings-agent.svg" width="49%" alt="Earnings Agent: five AI predictions shown as diving judges, with the highest and lowest crossed out.">
-</p>
-<p>
-<img src="cards/car-finder.svg" width="49%" alt="Car Finder: checks a used car's MOT, mileage, history and finance before you buy, drawn with number plates.">
-<img src="cards/stock-finder.svg" width="49%" alt="Stock Finder: compares a shop price with the Amazon price and shows what's left after fees, drawn as a cardboard box.">
-</p>
-
-I'm happy to walk through any of these, and an AI agent console I'm building too.
+LedgerFlag, Car Finder and ScamShield are in private repos. I'm happy to walk through the code.
 
 ## What's behind each one
 
@@ -40,11 +33,9 @@ I'm happy to walk through any of these, and an AI agent console I'm building too
 | [LeakGuard](https://github.com/userVatsal/leakguard) · [try](https://leakguard-gilt.vercel.app) | Finding keys in every past commit, without printing them | Python, GitHub Actions |
 | [QuantTrap](https://github.com/userVatsal/micro1-eval) · [play](https://quanttrap.vercel.app) | Naming the exact mistake behind a wrong answer | Python |
 | [Goldrush](https://github.com/userVatsal/Cambridge-battlecode) · [see](https://goldrush-bot.vercel.app) | Making every decision inside a strict computing limit | C++, Python |
+| LedgerFlag · [try](https://ledgerflag.vercel.app) | Turning official insolvency notices into one plain answer | TypeScript, Next.js, Postgres |
+| Car Finder · [try](https://uk-car-finder.vercel.app) | Never treating a missing fact as a pass | Python, Streamlit |
 | ScamShield | Spotting a scam that has no spelling mistakes | Python |
-| vatsalfund | Never buying twice, even after a crash | Python |
-| Earnings Agent | One bad AI answer out of five | Python, Claude |
-| Car Finder | Never treating a missing fact as a pass | Python, Streamlit |
-| Stock Finder | Matching the same product across two shops | Python |
 
 **Also building:** [OutputLens](https://outputlens.com) ([code](https://github.com/userVatsal/outputlens)), which shows investors the range of outcomes before they buy, and [Vaani Social](https://vaani.life) ([code](https://github.com/userVatsal/vaanisocial)), a text-first social network for the Indian diaspora. Both use React, TypeScript and Supabase.
 
