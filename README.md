@@ -12,6 +12,7 @@ Tap a name to open it. Nothing to install, no sign-up, and they all work on a ph
 
 - **[Poker Finance](https://dmu-poker-finance.vercel.app)**: play poker against bots that bet the way real banks and funds trade.
 - **[Goldrush](https://goldrush-bot.vercel.app)**: a one-minute digging game against my bot. Beat the easy one, then try the one with the bug fixed.
+- **[ScamShield](https://scam-or-real.vercel.app)**: ten texts, scam or real? Then check one you've been sent.
 - **[QuantTrap](https://quanttrap.vercel.app)**: 30 money questions. One answer is right, and the rest are traps.
 - **[LeakGuard](https://leakguard-gilt.vercel.app)**: find the passwords someone left in a file, and tap to fix them.
 - **[Car Finder](https://uk-car-finder.vercel.app)**: three used cars, one clean history. Pick one and see what it's hiding.
@@ -31,7 +32,7 @@ Tap a name to open it. Nothing to install, no sign-up, and they all work on a ph
 </p>
 <p>
 <a href="https://goldrush-bot.vercel.app"><img src="cards/goldrush.svg" width="49%" alt="Goldrush: a pixel gold mine showing a game bot going from 14 wins out of 18 to all 18."></a>
-<img src="cards/scamshield.svg" width="49%" alt="ScamShield: a phone marks a fake bank text as a scam. Private repo.">
+<a href="https://scam-or-real.vercel.app"><img src="cards/scamshield.svg" width="49%" alt="ScamShield: a phone marks a fake bank text as a scam. Try it live."></a>
 </p>
 
 LedgerFlag, Car Finder and ScamShield are in private repos. I'm happy to walk through the code.
@@ -46,7 +47,7 @@ LedgerFlag, Car Finder and ScamShield are in private repos. I'm happy to walk th
 | [Goldrush](https://github.com/userVatsal/Cambridge-battlecode) · [play](https://goldrush-bot.vercel.app) | Making every decision inside a strict computing limit | C++, Python |
 | LedgerFlag · [try](https://ledgerflag.vercel.app) | Turning official insolvency notices into one plain answer | TypeScript, Next.js, Postgres |
 | Car Finder · [try](https://uk-car-finder.vercel.app) | Never treating a missing fact as a pass | Python, Streamlit |
-| ScamShield | Spotting a scam that has no spelling mistakes | Python |
+| ScamShield · [try](https://scam-or-real.vercel.app) | Spotting a scam that has no spelling mistakes | Python |
 
 **Also building:** [OutputLens](https://outputlens.com) ([code](https://github.com/userVatsal/outputlens)), which shows investors the range of outcomes before they buy, and [Vaani Social](https://vaani.life) ([code](https://github.com/userVatsal/vaanisocial)), a text-first social network for the Indian diaspora. Both use React, TypeScript and Supabase.
 
