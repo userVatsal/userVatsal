@@ -6,7 +6,7 @@ I work on two things at once: the code, and how it feels to use. **Every project
 
 [Email](mailto:userVatsal@outlook.com) · [LinkedIn](https://linkedin.com/in/uservatsal) · [OutputLens](https://outputlens.com)
 
-## Play with these
+## Featured
 
 <a href="https://dmu-poker-finance.vercel.app"><img src="cards/poker-finance.svg" width="100%" alt="Poker Finance: can you beat Wall Street at poker? 37 banks and hedge funds, each playing the way it trades. Play it free."></a>
 
