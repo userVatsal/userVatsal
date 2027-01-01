@@ -1,57 +1,72 @@
-<p align="center">
-  <img src="header.svg" width="100%" alt="Animated terminal: whoami returns Vatsal Pareshkumar, AI student at De Montfort University, founder of Vats Labs and president of DMU Quant Society, then a Monte Carlo simulation draws 32 price paths.">
+<p align="center"><img src="cards/header.svg" width="100%" alt="VATSAL, with each letter drawn in the style of a different project: a text message, a redacted file, a board game, a gold mine, an emergency stop and a diving judge's scorecard. Vatsal Pareshkumar. I build software, then design how it feels to use."></p>
+
+I study Artificial Intelligence at De Montfort University and run **Vats Labs**. I'm also President of the **DMU Quant Society**.
+
+I work on two things at once: the code, and how it feels to use. **Every project below has its own look, taken from what it does.** A scam checker looks like a text message. A trading system looks like a machine with a stop button.
+
+[Email](mailto:userVatsal@outlook.com) · [LinkedIn](https://linkedin.com/in/uservatsal) · [OutputLens](https://outputlens.com)
+
+## Play with these
+
+<a href="https://dmu-poker-finance.vercel.app"><img src="cards/poker-finance.svg" width="100%" alt="Poker Finance: can you beat Wall Street at poker? 37 banks and hedge funds, each playing the way it trades. Play it free."></a>
+
+<p>
+<a href="https://leakguard-gilt.vercel.app"><img src="cards/leakguard.svg" width="49%" alt="LeakGuard: passwords in code are blacked out and the merge is blocked. Try it live."></a>
+<a href="https://quanttrap.vercel.app"><img src="cards/quanttrap.svg" width="49%" alt="QuantTrap: 30 finance questions that catch AI models, drawn as a board game. Play it live."></a>
+</p>
+<p>
+<a href="https://goldrush-bot.vercel.app"><img src="cards/goldrush.svg" width="49%" alt="Goldrush: a pixel gold mine showing a game bot going from 14 wins out of 18 to all 18."></a>
+<img src="cards/scamshield.svg" width="49%" alt="ScamShield: a phone marks a fake bank text as a scam. Private repo.">
 </p>
 
-I study Artificial Intelligence at De Montfort University in Leicester and build software where AI meets quantitative finance. Most of it is solo work under Vats Labs. I'm also President of the DMU Quant Society.
+## Built, and kept private
 
-## Projects
+<p>
+<img src="cards/vatsalfund.svg" width="49%" alt="vatsalfund: a share-trading system that stops after losing 3% in a day, drawn as a machine with an emergency stop.">
+<img src="cards/earnings-agent.svg" width="49%" alt="Earnings Agent: five AI predictions shown as diving judges, with the highest and lowest crossed out.">
+</p>
+<p>
+<img src="cards/car-finder.svg" width="49%" alt="Car Finder: checks a used car's MOT, mileage, history and finance before you buy, drawn with number plates.">
+<img src="cards/stock-finder.svg" width="49%" alt="Stock Finder: compares a shop price with the Amazon price and shows what's left after fees, drawn as a cardboard box.">
+</p>
 
-**[Poker Finance](https://github.com/userVatsal/poker-finance)** · [play it](https://dmu-poker-finance.vercel.app)\
-Poker against 37 banks and hedge funds, where each bot plays the way its firm trades. Built for the DMU Quant Society.\
-`TypeScript` `React` `Vitest`
+I'm happy to walk through any of these, and an AI agent console I'm building too.
 
-**[LeakGuard](https://github.com/userVatsal/leakguard)**\
-Finds passwords and API keys in code and in git history, and blocks the merge.\
-`Python` `GitHub Actions`
+## What's behind each one
 
-**[QuantTrap](https://github.com/userVatsal/micro1-eval)**\
-30 finance questions that catch AI models out, marked by code that names the exact mistake.\
-`Python` `LLM evaluation`
+| Project | The hard part | Built with |
+| --- | --- | --- |
+| [Poker Finance](https://github.com/userVatsal/poker-finance) · [play](https://dmu-poker-finance.vercel.app) | 37 bots, each with its own trading style | TypeScript, React |
+| [LeakGuard](https://github.com/userVatsal/leakguard) · [try](https://leakguard-gilt.vercel.app) | Finding keys in every past commit, without printing them | Python, GitHub Actions |
+| [QuantTrap](https://github.com/userVatsal/micro1-eval) · [play](https://quanttrap.vercel.app) | Naming the exact mistake behind a wrong answer | Python |
+| [Goldrush](https://github.com/userVatsal/Cambridge-battlecode) · [see](https://goldrush-bot.vercel.app) | Making every decision inside a strict computing limit | C++, Python |
+| ScamShield | Spotting a scam that has no spelling mistakes | Python |
+| vatsalfund | Never buying twice, even after a crash | Python |
+| Earnings Agent | One bad AI answer out of five | Python, Claude |
+| Car Finder | Never treating a missing fact as a pass | Python, Streamlit |
+| Stock Finder | Matching the same product across two shops | Python |
 
-**[Goldrush](https://github.com/userVatsal/Cambridge-battlecode)**\
-A Cambridge Battlecode bot that went from 14 to 18 wins out of 18 against the starter bot over nine tested versions.\
-`C++` `Python`
-
-**[OutputLens](https://outputlens.com)** · [code](https://github.com/userVatsal/outputlens)\
-Shows investors the range of outcomes before they buy, using Monte Carlo simulation, GARCH volatility and market regimes.\
-`React` `TypeScript` `Supabase`
-
-**[Vaani Social](https://vaani.life)** · [code](https://github.com/userVatsal/vaanisocial)\
-A text-first social network for the Indian diaspora.\
-`React` `TypeScript` `Supabase`
-
-**In private repos, happy to walk through them:** a share-trading engine with a kill switch, a live earnings-forecasting agent, a bank scam detector, a used-car checker, and an AI agent console.
+**Also building:** [OutputLens](https://outputlens.com) ([code](https://github.com/userVatsal/outputlens)), which shows investors the range of outcomes before they buy, and [Vaani Social](https://vaani.life) ([code](https://github.com/userVatsal/vaanisocial)), a text-first social network for the Indian diaspora. Both use React, TypeScript and Supabase.
 
 ## Competitions
 
 | Year | Event | Result |
-|------|-------|--------|
+| --- | --- | --- |
 | 2026 | Cambridge Battlecode, autumn | C++ bot, team Hidden Gold Clusters |
-| 2026 | Explaining Markets, UChicago × Optiver | Live AI earnings-reaction forecasting. First submission Q4 2026 |
-| 2026 | Optiver AI Chessathon | Python chess agent. Top 50% of 400 teams |
-| 2025 | IBM Hackathon, University of Leicester | Financial data and trading. 5th of 20 teams |
+| 2026 | Explaining Markets, UChicago × Optiver | Live AI forecasts of how shares react to results. First submission Q4 2026 |
+| 2026 | Optiver AI Chessathon | Top 50% of 400 teams, Python chess agent |
+| 2025 | IBM Hackathon, University of Leicester | 5th of 20 teams, financial data and trading |
 
-## Stack
+## About me
 
-**Use:** `Python` `TypeScript` `JavaScript` `SQL` `HTML/CSS` `Kotlin` `React` `Tailwind` `FastAPI` `Supabase` `PostgreSQL` `Git`\
-**Learning:** `Rust` `Go` `C++` `C#` `Java` `OCaml`
+<p align="center"><img src="header.svg" width="100%" alt="Animated terminal: whoami returns Vatsal Pareshkumar, AI student at De Montfort University, founder of Vats Labs and president of DMU Quant Society. Then a Monte Carlo simulation draws 32 price paths."></p>
 
-## Education
+| | |
+| --- | --- |
+| **I use** | Python, TypeScript, JavaScript, SQL, HTML and CSS, Kotlin, React, Tailwind, FastAPI, Supabase, PostgreSQL, Git |
+| **I'm learning** | C++, Rust, Go, C#, Java, OCaml |
+| **Studying** | BSc Artificial Intelligence, De Montfort University, 2026 to 2029 |
+| **Before that** | STEM Foundation Year (Computer Science), University of Leicester, 2024 to 2025 |
+| **Research** | Nuffield Research Placement: a tool that reads and digitises old English texts |
 
-De Montfort University · BSc Artificial Intelligence · 2026–2029\
-University of Leicester · STEM Foundation Year (Computer Science) · 2024–2025\
-Nuffield Research Placement · OCR tool to extract and digitise old English texts
-
-## Contact
-
-[Email](mailto:userVatsal@outlook.com) · [LinkedIn](https://linkedin.com/in/uservatsal)
+Looking for internships in software, data and quant for 2027 and 2028. [Say hello](mailto:userVatsal@outlook.com).
