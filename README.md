@@ -6,6 +6,17 @@ I work on two things at once: the code, and how it feels to use. **Every project
 
 [Email](mailto:userVatsal@outlook.com) · [LinkedIn](https://linkedin.com/in/uservatsal) · [OutputLens](https://outputlens.com)
 
+## Try one now
+
+Tap a name to open it. Nothing to install, no sign-up, and they all work on a phone.
+
+- **[Poker Finance](https://dmu-poker-finance.vercel.app)**: play poker against bots that bet the way real banks and funds trade.
+- **[Goldrush](https://goldrush-bot.vercel.app)**: a one-minute digging game against my bot. Beat the easy one, then try the one with the bug fixed.
+- **[QuantTrap](https://quanttrap.vercel.app)**: 30 money questions. One answer is right, and the rest are traps.
+- **[LeakGuard](https://leakguard-gilt.vercel.app)**: find the passwords someone left in a file, and tap to fix them.
+- **[Car Finder](https://uk-car-finder.vercel.app)**: three used cars, one clean history. Pick one and see what it's hiding.
+- **[LedgerFlag](https://ledgerflag.vercel.app)**: check whether a UK company has gone bust before you work with it.
+
 ## Featured
 
 <a href="https://dmu-poker-finance.vercel.app"><img src="cards/poker-finance.svg" width="100%" alt="Poker Finance: can you beat Wall Street at poker? 37 banks and hedge funds, each playing the way it trades. Play it free."></a>
@@ -32,7 +43,7 @@ LedgerFlag, Car Finder and ScamShield are in private repos. I'm happy to walk th
 | [Poker Finance](https://github.com/userVatsal/poker-finance) · [play](https://dmu-poker-finance.vercel.app) | 37 bots, each with its own trading style | TypeScript, React |
 | [LeakGuard](https://github.com/userVatsal/leakguard) · [try](https://leakguard-gilt.vercel.app) | Finding keys in every past commit, without printing them | Python, GitHub Actions |
 | [QuantTrap](https://github.com/userVatsal/micro1-eval) · [play](https://quanttrap.vercel.app) | Naming the exact mistake behind a wrong answer | Python |
-| [Goldrush](https://github.com/userVatsal/Cambridge-battlecode) · [see](https://goldrush-bot.vercel.app) | Making every decision inside a strict computing limit | C++, Python |
+| [Goldrush](https://github.com/userVatsal/Cambridge-battlecode) · [play](https://goldrush-bot.vercel.app) | Making every decision inside a strict computing limit | C++, Python |
 | LedgerFlag · [try](https://ledgerflag.vercel.app) | Turning official insolvency notices into one plain answer | TypeScript, Next.js, Postgres |
 | Car Finder · [try](https://uk-car-finder.vercel.app) | Never treating a missing fact as a pass | Python, Streamlit |
 | ScamShield | Spotting a scam that has no spelling mistakes | Python |
