@@ -6,29 +6,37 @@ I study Artificial Intelligence at De Montfort University in Leicester and build
 
 ## Projects
 
-**[OutputLens](https://outputlens.com)**\
-Probabilistic risk analysis for investors. GARCH for volatility, Hidden Markov Models for market regimes and Monte Carlo for price paths, with an AI analysis layer on top.\
-`React` `TypeScript` `Supabase` `FastAPI` `Anthropic API`
+**[Poker Finance](https://github.com/userVatsal/poker-finance)** · [play it](https://dmu-poker-finance.vercel.app)\
+Poker against 37 banks and hedge funds, where each bot plays the way its firm trades. Built for the DMU Quant Society.\
+`TypeScript` `React` `Vitest`
 
-**[Vaani Social](https://vaani.life)**\
+**[LeakGuard](https://github.com/userVatsal/leakguard)**\
+Finds passwords and API keys in code and in git history, and blocks the merge.\
+`Python` `GitHub Actions`
+
+**[QuantTrap](https://github.com/userVatsal/micro1-eval)**\
+30 finance questions that catch AI models out, marked by code that names the exact mistake.\
+`Python` `LLM evaluation`
+
+**[Goldrush](https://github.com/userVatsal/Cambridge-battlecode)**\
+A Cambridge Battlecode bot that went from 14 to 18 wins out of 18 against the starter bot over nine tested versions.\
+`C++` `Python`
+
+**[OutputLens](https://outputlens.com)** · [code](https://github.com/userVatsal/outputlens)\
+Shows investors the range of outcomes before they buy, using Monte Carlo simulation, GARCH volatility and market regimes.\
+`React` `TypeScript` `Supabase`
+
+**[Vaani Social](https://vaani.life)** · [code](https://github.com/userVatsal/vaanisocial)\
 A text-first social network for the Indian diaspora.\
-`Kotlin` `Jetpack Compose` `Supabase`
+`React` `TypeScript` `Supabase`
 
-**AgentFlow**\
-Multi-agent orchestration. Agents stream their work over WebSockets, take requests through WhatsApp, generate images with FLUX and refine their own prompts between runs.\
-`Python` `FastAPI` `React` `TypeScript` `Twilio`
-
-**Systematic trading** (private)\
-Research and execution tooling for systematic strategies in UK, European and North American markets, including a typed Trading 212 API client.\
-`Python` `Pydantic`
-
-**UK Car Finder**\
-Used-car search for UK buyers, built on DVLA and DVSA vehicle and MOT data.
+**In private repos, happy to walk through them:** a share-trading engine with a kill switch, a live earnings-forecasting agent, a bank scam detector, a used-car checker, and an AI agent console.
 
 ## Competitions
 
 | Year | Event | Result |
 |------|-------|--------|
+| 2026 | Cambridge Battlecode, autumn | C++ bot, team Hidden Gold Clusters |
 | 2026 | Explaining Markets, UChicago × Optiver | Live AI earnings-reaction forecasting. First submission Q4 2026 |
 | 2026 | Optiver AI Chessathon | Python chess agent. Top 50% of 400 teams |
 | 2025 | IBM Hackathon, University of Leicester | Financial data and trading. 5th of 20 teams |
